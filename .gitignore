@@ -1,0 +1,5 @@
+.next
+.npm-cache
+node_modules
+*.log
+tsconfig.tsbuildinfo
